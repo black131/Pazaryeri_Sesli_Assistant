@@ -1,0 +1,40 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-pazaryeri}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-pazaryeri_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-pazaryeri}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-pazaryeri}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  server:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-pazaryeri}:${POSTGRES_PASSWORD:-pazaryeri_dev}@db:5432/${POSTGRES_DB:-pazaryeri}
+      SERVER_BIND_ADDR: 0.0.0.0:8080
+      SESSION_TTL_HOURS: ${SESSION_TTL_HOURS:-720}
+      AUTH_RATE_LIMIT_PER_MIN: ${AUTH_RATE_LIMIT_PER_MIN:-10}
+      DB_MAX_CONNECTIONS: ${DB_MAX_CONNECTIONS:-10}
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+      STT_URL: ${STT_URL:-}
+      STT_API_KEY: ${STT_API_KEY:-}
+      STT_MODEL: ${STT_MODEL:-}
+      RUST_LOG: ${RUST_LOG:-pazaryeri_server=info}
+    ports:
+      - "8080:8080"
+
+volumes:
+  pgdata:

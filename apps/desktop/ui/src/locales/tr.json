@@ -1,0 +1,279 @@
+{
+  "app": {
+    "name": "Pazaryeri Satıcı Asistanı",
+    "tagline": "MAĞAZA YÖNETİMİ",
+    "primaryNavigation": "Ana gezinme",
+    "workspace": "Çalışma alanı",
+    "storeSelectorPlaceholder": "Çoklu mağaza (yakında)",
+    "activeStore": "Aktif mağaza",
+    "defaultStoreName": "Örnek Mağaza",
+    "devBadge": "Geliştirme"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "profit": "Ürünler ve Kâr",
+    "listing": "Listeleme",
+    "questions": "Sorular",
+    "approval": "Onay Kuyruğu",
+    "settings": "Ayarlar",
+    "wizard": "Kurulum Sihirbazı",
+    "devComponents": "Bileşenler (Dev)"
+  },
+  "common": {
+    "loading": "Yükleniyor...",
+    "retry": "Tekrar dene",
+    "cancel": "Vazgeç",
+    "save": "Kaydet",
+    "close": "Kapat",
+    "next": "İleri",
+    "back": "Geri",
+    "finish": "Tamamla",
+    "searchPlaceholder": "Ara...",
+    "noResults": "Gösterilecek kayıt bulunamadı.",
+    "errorGeneric": "İşlem sırasında bir hata oluştu. Lütfen tekrar dene.",
+    "refresh": "Yenile",
+    "pageOf": "Sayfa {{page}} / {{total}}",
+    "previous": "Önceki",
+    "nextPage": "Sonraki",
+    "soon": "Yakında",
+    "expired": "Süre doldu",
+    "minutesLeft": "{{count}} dk kaldı",
+    "hoursLeft": "{{count}} saat kaldı",
+    "daysLeft": "{{count}} gün kaldı",
+    "sample": "Örnek veri"
+  },
+  "home": {
+    "title": "Ana Sayfa",
+    "subtitle": "Bugün yapman gereken işler ve mağaza özeti burada görünecek.",
+    "coreStatusTitle": "Çekirdek Bağlantı Durumu",
+    "coreStatusVersion": "Uygulama sürümü",
+    "coreStatusMode": "Çalışma modu",
+    "coreStatusDb": "Yerel veritabanı",
+    "coreStatusConnected": "Hazır",
+    "coreStatusMock": "Tarayıcı önizleme (mock)",
+    "coreStatusTauri": "Tauri masaüstü çekirdeği",
+    "emptyBriefingTitle": "Henüz günlük brifing yok",
+    "emptyBriefingDesc": "Mağazanı bağladıktan sonra her sabah öncelikli 5 işin burada listelenir.",
+    "openWizardCta": "Kurulum Sihirbazını Aç",
+    "hero": "Dükkânında bugün neye bakalım?",
+    "commands": {
+      "briefing": "Bugün ne yapmalıyım?",
+      "questions": "Bekleyen soruları göster",
+      "approvals": "Onay bekleyenleri aç",
+      "losing": "Zarar eden ürünler hangileri?"
+    },
+    "notConnected": "Trendyol mağazan henüz bağlı değil. Aşağıdakiler nasıl görüneceğini gösteren örneklerdir.",
+    "connect": "Mağazanı bağla",
+    "todayTitle": "Bugünün işleri",
+    "open": "Aç",
+    "trust": "Onayın olmadan Trendyol'a hiçbir şey gönderilmez.",
+    "stats": {
+      "questions": "Bekleyen soru",
+      "losses": "Zarar eden ürün",
+      "approvals": "Onay bekleyen taslak"
+    },
+    "tasks": {
+      "question": "Soruyu cevapla: {{product}}",
+      "questionReason": "Cevap süresinin dolmasına {{hours}} saat kaldı.",
+      "loss": "Fiyatı kontrol et: {{product}}",
+      "lossReason": "Satış başına kâr: {{amount}}",
+      "approval": "{{count}} taslak onayını bekliyor",
+      "approvalReason": "Onaylamadan yayınlanmaz."
+    },
+    "profitChart": "Satış başı kâr"
+  },
+  "profit": {
+    "title": "Ürünler ve Kâr",
+    "subtitle": "Her ürünün birim kârı, hesaba yatacak tutarı ve fiyat simülasyonu (Hafta 2)."
+  },
+  "listing": {
+    "title": "Listeleme",
+    "subtitle": "Pazaryeri kurallarına uygun başlık, açıklama ve zorunlu özellik editörü (Hafta 2)."
+  },
+  "questions": {
+    "title": "Sorular",
+    "subtitle": "Trendyol'dan gelen müşteri sorularını takip et.",
+    "eyebrow": "MÜŞTERİ İLETİŞİMİ",
+    "live": "Canlı Trendyol verisi",
+    "lastUpdated": "Son yenileme",
+    "searchPlaceholder": "Ürün veya soru ara...",
+    "inbox": "Gelen sorular",
+    "product": "Ürün",
+    "customerQuestion": "Müşteri sorusu",
+    "selectQuestion": "Detaylarını görmek için bir soru seç.",
+    "noFilteredResults": "Bu arama ve filtrelerle eşleşen soru bulunamadı.",
+    "older": "24 saati geçti",
+    "filters": {
+      "all": "Tümü",
+      "older": "24 saati geçen"
+    },
+    "emptyTitle": "Cevap bekleyen soru yok",
+    "emptyDescription": "Yeni bir soru geldiğinde burada görünür.",
+    "unknownProduct": "Ürün adı belirtilmemiş",
+    "readOnlyHint": "Bu soru Trendyol'dan canlı alındı. 24 saat etiketi yalnızca soru yaşını gösterir; Trendyol yanıt süresi değildir. Bu ekrandan yanıt gönderilmez.",
+    "hoursLeft": "{{hours}} saat kaldı",
+    "usedFacts": "Kullanılan bilgi: {{facts}}",
+    "needsSeller": "Bu bilgi ürün kaydında yok, cevabı sen yaz.",
+    "answer": "Cevabın (en az 10 karakter)",
+    "send": "Onaya gönder",
+    "queued": "Onay bekliyor (örnek)"
+  },
+  "approval": {
+    "title": "Onay Kuyruğu",
+    "subtitle": "Pazaryerine gönderilmeden önce onayını bekleyen tüm taslaklar (Hafta 3)."
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "subtitle": "Yapay zeka, Trendyol bağlantısı, Telegram ve yerel yedekleme ayarları."
+  },
+  "wizard": {
+    "title": "Kurulum Sihirbazı",
+    "stepIndicator": "Adım {{current}} / {{total}}",
+    "steps": {
+      "account": "Hesap",
+      "business": "İşletme",
+      "trendyol": "Trendyol",
+      "ai": "Yapay Zeka",
+      "telegram": "Telegram",
+      "finish": "Bitiş"
+    },
+    "account": {
+      "heading": "Hesabını oluştur",
+      "desc": "Deneme lisansın ve Asistan AI kotan hesabınla birlikte otomatik tanımlanır.",
+      "email": "E-posta adresi",
+      "emailPlaceholder": "ornek@magaza.com",
+      "password": "Şifre",
+      "passwordPlaceholder": "En az 8 karakter",
+      "passwordConfirm": "Şifre tekrar",
+      "terms": "Kullanım koşullarını ve aydınlatma metnini okudum, onaylıyorum.",
+      "errEmail": "Geçerli bir e-posta adresi gir.",
+      "errPassword": "Şifre en az 8 karakter olmalı.",
+      "errPasswordMatch": "Şifreler eşleşmiyor.",
+      "errTerms": "Devam etmek için koşulları onaylamalısın."
+    },
+    "business": {
+      "heading": "İşletme bilgileri",
+      "desc": "Kâr hesabı ve müşteri cevap üslubu bu bilgilere göre ayarlanır.",
+      "name": "İşletme / Mağaza adı",
+      "namePlaceholder": "Örn: Anadolu Ev Tekstili",
+      "taxProfile": "Vergi profili",
+      "taxCompany": "KDV mükellefi şirket",
+      "taxSole": "Şahıs işletmesi",
+      "taxExempt": "Esnaf muafiyeti",
+      "tone": "Müşteri cevap üslubu",
+      "toneFriendly": "Samimi ve sıcak",
+      "toneFormal": "Resmi ve kurumsal",
+      "errName": "İşletme adı boş bırakılamaz."
+    },
+    "trendyol": {
+      "heading": "Trendyol bağlantısı",
+      "desc": "API anahtarların yalnızca kendi bilgisayarında Windows Kimlik Bilgisi Yöneticisi'nde saklanır.",
+      "sellerId": "Satıcı ID",
+      "apiKey": "API Key",
+      "apiSecret": "API Secret",
+      "guideLink": "Bu bilgileri nereden bulurum?",
+      "guideTitle": "Trendyol API bilgileri nasıl alınır?",
+      "guideBody": "Trendyol Satıcı Paneli > Hesap Bilgilerim > Entegrasyon Bilgileri ekranından Satıcı ID, API Key ve API Secret bilgilerini kopyalayabilirsin.",
+      "testBtn": "Bağlantıyı test et",
+      "testing": "Bağlantı test ediliyor...",
+      "testSuccess": "Trendyol bağlantısı başarılı!",
+      "testFail": "Trendyol bilgileri hatalı görünüyor. Bilgileri kontrol edip tekrar dene.",
+      "desktopRequired": "Trendyol bağlantısını test etmek için masaüstü uygulamasını aç.",
+      "errFields": "Satıcı ID, API Key ve API Secret alanlarının tamamını doldur."
+    },
+    "ai": {
+      "heading": "Yapay zeka seçimi",
+      "desc": "Kişisel veriler bilgisayarından çıkmadan otomatik temizlenir.",
+      "assistantTitle": "Asistan AI (önerilen, hiçbir ayar gerektirmez)",
+      "assistantDesc": "Abonelik kotan dahilinde hemen çalışır. Ayrı API hesabı gerekmez.",
+      "byokTitle": "Kendi API anahtarım",
+      "byokDesc": "Anthropic, OpenAI veya Gemini API anahtarını gir; istekler doğrudan sağlayıcıya gider.",
+      "provider": "Sağlayıcı",
+      "apiKey": "API Anahtarı",
+      "apiKeyPlaceholder": "sk-...",
+      "note": "Not: Claude Pro veya ChatGPT Plus sohbet abonelikleri API anahtarı değildir.",
+      "errApiKey": "Kendi anahtarını seçtiysen geçerli bir API anahtarı girmelisin."
+    },
+    "telegram": {
+      "heading": "Telegram'ı bağla (isteğe bağlı)",
+      "desc": "Sabah brifingini telefonuna al, müşteri soru taslaklarını tek dokunuşla onayla.",
+      "connectBtn": "Bağla",
+      "laterBtn": "Sonra",
+      "codeReady": "Tek kullanımlık eşleşme kodun hazır:",
+      "openBot": "Telegram Botunu Aç",
+      "connectedBadge": "Eşleşme kodu oluşturuldu (mock)"
+    },
+    "finish": {
+      "heading": "Kurulum tamamlandı!",
+      "syncingTitle": "Ürünlerin arka planda çekiliyor",
+      "syncingDesc": "Trendyol kataloğun yerel veritabanına aktarılıyor. Bu sırada ürün maliyetlerini yükleyebilirsin.",
+      "uploadCostsBtn": "Maliyetlerini yükle",
+      "goHomeBtn": "Ana sayfaya git"
+    }
+  },
+  "components": {
+    "title": "Temel Bileşen Seti (Geliştirme)",
+    "subtitle": "H1-M2 kapsamında oluşturulan tüm ortak arayüz bileşenleri ve biçimlendiriciler.",
+    "buttons": "Butonlar",
+    "inputs": "Form Alanları",
+    "badges": "Rozetler",
+    "formatters": "Para, Tarih ve Süre Gösterimi",
+    "modalAndToast": "Modal ve Bildirim (Toast)",
+    "openModal": "Modal Aç",
+    "triggerToast": "Bildirim Göster",
+    "toastSample": "Örnek bildirim başarıyla gösterildi.",
+    "states": "Boş, Yükleniyor ve Hata Durumları",
+    "table": "Tablo (Sıralama, Filtreleme, Sayfalama)"
+  },
+  "voice": {
+    "title": "Sesli asistan",
+    "start": "Konuş",
+    "stop": "Bitir",
+    "listening": "Dinliyorum…",
+    "typeHint": "Ya da yaz, Enter'a bas",
+    "email": "E-posta",
+    "password": "Şifre",
+    "login": "Giriş yap",
+    "micDenied": "Mikrofona erişilemedi. Mikrofon iznini kontrol edip tekrar dene.",
+    "error": "Bir şeyler ters gitti. Tekrar dene.",
+    "spoken": "Sesli komut",
+    "serverDown": "Sunucuya ulaşılamıyor. Sunucunun çalıştığını kontrol edip tekrar dene.",
+    "close": "Asistanı kapat",
+    "intro": "Merhaba, mağaza asistanınım. “Bugün ne yapmalıyım?” diye sorabilirsin.",
+    "register": "Hesap oluştur",
+    "noAccount": "Hesabın yok mu? Oluştur",
+    "haveAccount": "Zaten hesabın var mı? Giriş yap"
+  },
+  "products": {
+    "title": "Ürünler ve Kâr",
+    "filters": {
+      "all": "Tümü",
+      "loss": "Zarar eden",
+      "missing": "Maliyeti eksik"
+    },
+    "name": "Ürün",
+    "price": "Satış fiyatı",
+    "cost": "Maliyet",
+    "commission": "Komisyon",
+    "cargo": "Kargo",
+    "profit": "Satış başı kâr",
+    "missing": "Maliyet gir",
+    "empty": "Bu filtrede ürün yok."
+  },
+  "queue": {
+    "title": "Onay Kuyruğu",
+    "before": "Şu an",
+    "after": "Önerilen",
+    "approve": "Onayla",
+    "reject": "Reddet",
+    "approved": "Onaylandı (örnek, gönderilmedi)",
+    "rejected": "Reddedildi"
+  },
+  "say": {
+    "prefix": "Örnek verilere göre:",
+    "questions": "{{count}} soru cevap bekliyor. En acili {{product}}, {{hours}} saat kaldı.",
+    "loss": "{{product}} satış başına {{amount}} kâr gösteriyor, fiyatını kontrol et.",
+    "approvals": "{{count}} taslak onayını bekliyor.",
+    "missing": "Maliyeti eksik ürün: {{products}}."
+  }
+}

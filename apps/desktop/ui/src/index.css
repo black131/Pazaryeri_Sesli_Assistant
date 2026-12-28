@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --background: 220 33% 98%;
+    --foreground: 222 47% 11%;
+    --primary: 245 75% 59%;
+    --primary-foreground: 210 40% 98%;
+    --muted: 220 20% 96%;
+    --muted-foreground: 215 16% 47%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 18% 90%;
+  }
+
+  html {
+    min-width: 360px;
+    background: #f6f7fb;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family:
+      Inter,
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  ::selection {
+    background: rgb(99 102 241 / 18%);
+    color: #1e1b4b;
+  }
+
+  :focus-visible {
+    outline-color: rgb(99 102 241 / 65%);
+  }
+}
+
+.app-shell {
+  background:
+    radial-gradient(ellipse at 80% 0%, rgb(224 231 255 / 30%), transparent 34rem), #f6f7fb;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  * {
+    scrollbar-color: #cbd5e1 transparent;
+    scrollbar-width: thin;
+  }
+}
+
+/* Sayfa açılış animasyonu; hareket azaltma tercihinde kapalı. */
+@media (prefers-reduced-motion: no-preference) {
+  .page-enter > * {
+    animation: page-enter 0.35s ease-out both;
+  }
+  @keyframes page-enter {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+}

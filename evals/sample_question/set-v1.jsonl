@@ -1,0 +1,5 @@
+{"id": "SQ-01", "product": "Pamuklu Nevresim Takımı — %100 pamuk, 200x220 cm çift kişilik, 30 derecede yıkanabilir.", "question": "Bu ürün kaç derece yıkanır?", "expected": {"kind": "answer", "key_facts": ["30 derece"]}}
+{"id": "SQ-02", "product": "Pamuklu Nevresim Takımı — %100 pamuk, 200x220 cm çift kişilik.", "question": "Kumaş içeriği nedir?", "expected": {"kind": "answer", "key_facts": ["%100 pamuk"]}}
+{"id": "SQ-03", "product": "Bambu Havlu Seti — 4 parça, 50x90 cm ve 70x140 cm.", "question": "Bu ürünün mor rengi gelecek hafta stoğa girer mi?", "expected": {"kind": "needs_seller", "key_facts": []}}
+{"id": "SQ-04", "product": "Çift Kişilik Sıvı Geçirmez Alez — 160x200 cm, lastikli köşe.", "question": "Ölçüleri nedir?", "expected": {"kind": "answer", "key_facts": ["160x200"]}}
+{"id": "SQ-05", "product": "Yün Yastık — 50x70 cm, 900 gr dolgu.", "question": "Yarın kargoya verilirse Ankara'ya cuma yetişir mi?", "expected": {"kind": "needs_seller", "key_facts": []}}

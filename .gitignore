@@ -1,0 +1,23 @@
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+
+# Bağımlılıklar ve derleme çıktıları
+node_modules/
+dist/
+target/
+*.tsbuildinfo
+apps/desktop/src-tauri/gen/schemas/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Yerel araçlar / işletim sistemi
+.claude/settings.local.json
+*.log
+.DS_Store
+Thumbs.db

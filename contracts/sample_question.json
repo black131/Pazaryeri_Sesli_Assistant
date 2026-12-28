@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SampleQuestionDraft",
+  "type": "object",
+  "required": [
+    "answer",
+    "confidence",
+    "used_facts",
+    "needs_seller"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "answer": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "used_facts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "needs_seller": {
+      "type": "boolean"
+    }
+  }
+}
